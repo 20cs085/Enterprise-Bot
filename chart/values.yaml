@@ -25,6 +25,6 @@ config:
 ingress:
   enabled: true
   className: nginx
-  host: demo.local
+  host: enterprise-bot.local
   path: /
   pathType: Prefix
