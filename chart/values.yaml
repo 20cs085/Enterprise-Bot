@@ -23,7 +23,7 @@ config:
   APP_ENV: production
 
 ingress:
-  enabled: true
+  enabled: false
   className: nginx
   host: enterprise-bot.local
   path: /
