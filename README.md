@@ -1347,9 +1347,6 @@ chmod +x runApp.sh setup.sh script/*.sh
 - `chmod +x` – Gives execution permission to the scripts.
 - `./runApp.sh` – Starts the automated installation and deployment process.
 
-## 23. AI Tool Usage
-
-AI tools were used during development to assist with understanding DevOps concepts, troubleshooting issues, reviewing configuration files, and preparing documentation.
 
 All project configurations and deployment steps were reviewed and tested in the local WSL Ubuntu environment.
 
